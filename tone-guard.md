@@ -1,6 +1,6 @@
 # TaxFlow — Tone Guard
 
-> Sursă: Strategie de Marketing & Comunicare TaxFlow. Folosit pentru a valida tone-ul fiecărui post înainte de publicare.
+> Sursă: Strategie de Marketing & Comunicare TaxFlow, actualizată cu Analiza prezentării serviciilor și a tiparelor clienților (11.12.2026). Folosit pentru a valida tone-ul fiecărui post înainte de publicare.
 
 ---
 
@@ -14,11 +14,11 @@
 ## ✅ Suntem
 
 - Clari — explicăm financiarul pe limba antreprenorului
-- Calmi — transmitem stabilitate și control
+- Calmi — transmitem stabilitate și control; calm nu înseamnă liniștire
 - Predictibili — fără surprize sau schimbări de ton
 - Profesioniști — cu autoritate liniștită
 - Structurați — orientați pe soluții, nu pe panică
-- Parteneri — nu „prestatori de acte"
+- Verificabili — ce afirmăm se poate arăta: cifră, proces, termen, mecanism
 - Proactivi — spunem înainte, nu după
 - Responsabili — asumăm ce ține de noi
 - Discreți — protejăm informația financiară a clienților
@@ -26,13 +26,67 @@
 ## ❌ NU suntem
 
 - NU motivaționali ("Crezi și vei reuși")
-- NU alarmiști ("E grav, trebuie urgent")
+- NU alarmiști ("E grav, trebuie urgent", "Pierzi bani")
 - NU tehnici în exces (jargon contabil inutil)
 - NU reci sau distanți
 - NU prescriptivi agresiv ("Trebuie să faci asta acum")
 - NU ironici sau sarcastici
 - NU familiali forțat ("Hei, prietene")
 - NU "guru fiscali" sau "șmecheri cu taxe"
+- NU declarativi ("partener, nu prestator", "suntem alături de tine") fără dovadă concretă
+
+---
+
+## Reguli de scriere
+
+### 1. Cifra înlocuiește adjectivul
+Dacă o propoziție poate primi o cifră reală, o primește. Dacă nu există cifră verificată, propoziția se rescrie fără grad.
+- ❌ "Pierzi bani fără să știi."
+- ✅ "X% din profitul anului stă în creanțe mai vechi de 90 de zile."
+
+Cifra e un fapt, nu o amenințare — de aceea e permisă acolo unde adjectivul ar fi alarmist.
+
+### 2. Verdictul incomod în prima propoziție
+Disconfortul cititorului e semnal, nu ceva de calmat. Verdictul intră la început, nu în nota de subsol — formulat calm, cu cifră sau mecanism, niciodată cu urgență.
+
+### 3. Pornim de la tipar, nu de la serviciu
+Primul rând descrie o stare a antreprenorului, nu o activitate TaxFlow.
+
+### 4. Niciun caz identificabil
+Tiparul se depersonalizează: „un retailer”, „o firmă de servicii” — niciodată nume, oraș sau cifră care să permită identificarea.
+
+### 5. Optimizarea fiscală = ruta corectă, nu portiță
+Nu scriem „complet legal” într-un text care avertizează despre riscuri.
+
+### 6. Tensiune și soluție nu se amestecă
+Postările narative (tensiune) și cele structurate (soluție) au tonuri distincte și nu stau în același text.
+
+### 7. Fără repetiție structurală
+Două postări consecutive nu încep cu același tipar structural. Arhiva se citește înainte de fiecare draft.
+
+---
+
+## Două registre
+
+Vocea instituțională și vocea fondatorului nu se amestecă în același text.
+
+|  | TaxFlow (Sage) | Ion (fondator) |
+|---|---|---|
+| **Rol** | Descrie tiparul și rezolvă | Ia poziție și creează tensiune |
+| **Persoana** | „Tu” / impersonal, niciodată „eu” | „Eu”, experiență proprie |
+| **Deschidere** | Un contrast calm | O afirmație care contrazice norma industriei |
+| **Închidere** | O întrebare de reflecție sau nimic | O poziție, fără CTA |
+| **Interzis** | Opinie personală, ironie | Ton instituțional, ofertă comercială |
+
+Vocea lui Ion vorbește despre standarde („ce ar trebui să primească orice antreprenor de la contabilul lui”), nu despre povestea TaxFlow. Vizual: fără logo TaxFlow pe postările lui Ion.
+
+---
+
+## Meta (plătit)
+
+- Cuvântul-cârlig decide publicul. Fără termeni pe care publicul larg îi asociază cu un produs financiar („credit”, „împrumut”, „investiție”) în hook, când subiectul real e structurarea.
+- Unghiurile geografice (Moldova, Chișinău) stau în campaniile plătite, nu în organic.
+- Niciodată „schimbă-ți contabilul” și niciodată „audit” (activitate licențiată) — spunem „analiză financiară”.
 
 ---
 
@@ -65,6 +119,20 @@
 ❌ "Contabilitate completă pentru afaceri"
 ✅ "Control financiar fără stres. Fără surprize la final de lună."
 
+### Exemplu 6 — Pierderea invizibilă
+❌ "Pierzi bani în fiecare lună fără să-ți dai seama!"
+- Alarmist, fără cifră, sună a amenințare
+
+✅ "Amenda o vezi. Pe cealaltă, nu. Banii din facturile neîncasate de trei luni nu apar în declarații — apar în cash."
+- Contrast calm, mecanism concret, fără grad
+
+### Exemplu 7 — Diferențiere
+❌ "Nu suntem simpli contabili, suntem partenerul tău financiar."
+- Afirmație pe care o fac acum mai mulți competitori; nu poate fi verificată
+
+✅ "O balanță corectă nu răspunde la «cât pot scoate luna asta». Răspunde cineva care o citește."
+- Arată diferența prin întrebarea concretă, nu prin etichetă
+
 ---
 
 ## Checklist rapid înainte de publicare
@@ -76,4 +144,7 @@ Un post e aliniat cu tone-ul TaxFlow dacă:
 - [ ] Vorbește despre starea/transformarea antreprenorului, nu despre TaxFlow ca entitate
 - [ ] Nu folosește jargon contabil fără explicație
 - [ ] Sună calm și structurat, nu entuziast sau alarmist
+- [ ] Afirmația centrală poate fi verificată (cifră, proces, termen, mecanism), nu doar crezută
+- [ ] Respectă un singur registru (TaxFlow sau Ion), fără amestec
+- [ ] Dovedește o concluzie din analiză — dacă nu dovedește niciuna, nu se publică
 - [ ] Ar putea fi citit de Andreea, Eric, Victor sau Alexandru (avatarele) și ei să simtă "exact așa mă simt eu"
