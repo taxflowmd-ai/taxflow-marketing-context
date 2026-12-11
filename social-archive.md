@@ -856,6 +856,29 @@ Vrei să discutăm despre rezultatele testului? Scrie-ne în privat. La TaxFlow,
 
 ---
 
+## Post #35
+- **Data:** 11.12.2026
+- **Canale:** LinkedIn + Meta
+- **Tema strategică:** Tema 3 — Predictibilitate fiscală, fără surprize (riscul de migrare prevenit înainte de semnare, nu corectat după)
+- **Avatar țintă:** Fondator IMM
+- **Framing principal:** Postare de lansare pentru articolul RadarXpert despre 1C, vocea fondatorului. Hook cu replică de serial („Informația conduce lumea.”), apoi întrebarea reală a clienților („Trecem de pe 1C cât nu e prea târziu?”) și o poziție asumată („deocamdată, nu”). Mecanism: urgența migrării e creată de piață, nu de lege; un cloud fără drept de ieșire face firma chiriașă în propria istorie contabilă. Închidere cu trei verificări contractuale, fără CTA comercial.
+- **Conținut integral:**
+LinkedIn:
+„Informația conduce lumea.” Replica e dintr-un serial, dar descrie exact ce se joacă acum în contabilitatea din Moldova.
+În ultimele luni, mai mulți antreprenori ne-au întrebat același lucru: „Trecem de pe 1C cât nu e prea târziu?”
+Răspunsul nostru, deocamdată, e nu. Nu din loialitate față de un program, ci pentru că interdicția de care se tem nu a anunțat-o nimeni — iar urgența e cel mai prost moment pentru a semna un contract.
+Cine își mută evidența pe un serviciu în cloud fără un drept clar de ieșire nu mai e proprietarul propriei istorii contabile. E chiriaș în ea.
+Înainte de interfață merită citit contractul: a cui e baza de date, cum se scoate integral, ce se întâmplă cu ea dacă serviciul se închide.
+Am scris pe larg despre asta pe RadarXpert. Link în primul comentariu.
+
+Meta:
+„Trecem de pe 1C cât nu e prea târziu?” O întrebare pe care o auzim tot mai des.
+Răspunsul nostru: nu în grabă. Un program nou, fără drept clar de a pleca cu datele, te face chiriaș în propria contabilitate. Înainte de interfață, merită citit contractul.
+Articolul complet — link în comentariu.
+- **Note pentru evitarea repetiției:** Prima postare cu hook din cultura pop (replică de serial) — nu se reia curând. Metafora proprietar/chiriaș pentru date e consumată. NU s-a folosit contrastul acces/control (epuizat în #30); accesul furnizorului la date rămâne doar în articol. Prima postare care trimite la RadarXpert — păstrează separarea: TaxFlow nu apare în corpul articolului. Notă de arhivă: #23 apare de două ori (liniile 489 și 715) — de corectat manual.
+
+---
+
 ## Note de utilizare
 - **Tema strategică** = una din cele 6 teme din `strategic-themes.md`. Nu repeta aceeași temă 2 săptămâni la rând decât dacă unghiul e clar diferit.
 - **Avatar țintă** = unul din cele 4 avatare, sau "General" pentru postări de autoritate/brand care nu vizează un avatar specific.
