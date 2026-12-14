@@ -1,6 +1,6 @@
 # Ion Gonța — Tone Guard (vocea fondatorului)
 
-> Sursă: Brief strategic: tehnologie, standarde, asociație (27.11.2026), Direcția 2 — Standarde, poziție și voce publică; skill-ul RadarXpert (vocea-fondator).
+> Sursă: Brief strategic: tehnologie, standarde, asociație (27.11.2026), Direcția 2 — Standarde, poziție și voce publică; skill-ul RadarXpert (vocea-fondator); regulile de copywriting validate în KB (14.12.2026).
 > Se aplică postărilor de pe profilul personal al lui Ion și articolelor din seria RadarXpert. Pentru brandul TaxFlow (arhetip Sage) rămâne valabil `tone-guard.md`.
 > Contrastul e intenționat: **fondatorul provoacă, brandul demonstrează.**
 
@@ -73,6 +73,24 @@ Fără rezumat și fără CTA. Testul: dacă ultima frază poate fi ștearsă f�
 ### 8. Niciun caz identificabil
 Cazul este real, datat la nivel de an sau perioadă și anonimizat („unul dintre partenerii noștri"), fără cifre care permit recunoașterea.
 
+### 9. Sita de curățare
+Se aplică după redactare, înainte de checklist, în ordinea de mai jos, pentru postări și pentru articolele RadarXpert.
+
+1. **Practica se numește prin ce face cineva, nu prin substantivul procedurii.** Verbele transformate în substantive revin la verb. Ținte frecvente: asigurarea, efectuarea, realizarea, gestionarea, prestarea.
+   - ❌ „Lipsa efectuării reconcilierii lunare."
+   - ✅ „Nimeni nu reconciliază lunar."
+2. **Fără modale de ezitare.** Ies „poate", „ar fi bine să", „ar trebui, probabil". Calibrarea nu se face prin modale, ci prin regula de calibrare: se neagă varianta exagerată și se susține cea mai mică („Nu susțin că… Susțin altceva…"). Rămân doar modalele care descriu un risc juridic sau fiscal real.
+3. **Practica, nu eticheta.** Problemă, provocare, dificultate, soluție, haos operațional nu apar în text. Regula se aplică și mecanismului: X și Y din „Nu X, ci Y" sunt acțiuni sau întrebări verificabile, nu concepte.
+   - ❌ „Nu lipsa de transparență, ci…"
+   - ✅ „Nu «cât costă», ci «ce intră în preț și cine răspunde de fiecare parte»."
+4. **Adjectivul slab cedează criteriului.** Important, eficient, complex, corect se înlocuiesc cu criteriul sau cifra care le dovedește (regula 3). Niciodată cu un superlativ.
+5. **Testul ștergerii.** Fiecare cuvânt care poate dispărea fără pierdere de sens dispare.
+
+Ce NU se preia din regulile generale de copywriting, intenționat:
+- Adresarea directă: rămâne regula 6, fără „tu" către cititor.
+- Propozițiile scurte ca stil: rămâne ritmul de poziție, o frază analitică urmată de una care fixează ideea.
+- Exemplele de tip reclamă: exemplul e cazul real sau practica numită.
+
 ---
 
 ## Formulări care nu mai diferențiază
@@ -112,5 +130,6 @@ Au devenit narativ comun după Forumul FCAC (18–19.11.2026). Nu se folosesc ca
 - [ ] Zero CTA, zero logo TaxFlow, zero mențiune a AccounteX sau a asociației?
 - [ ] Persoana: „eu" pentru poziție, „noi" pentru muncă, fără „tu" imperativ?
 - [ ] Finalul e o poziție sau o inversare, nu un rezumat?
+- [ ] A trecut prin sita de curățare (regula 9), inclusiv X și Y din mecanism formulate ca acțiuni, nu ca etichete?
 - [ ] Cazul e anonimizat și nerecunoscut?
 - [ ] Postarea nu repetă structura ultimei postări a lui Ion (`social-archive.md`)?
