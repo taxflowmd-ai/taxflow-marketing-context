@@ -1,6 +1,6 @@
 # TaxFlow — Tone Guard
 
-> Sursă: Strategie de Marketing & Comunicare TaxFlow, actualizată cu Analiza prezentării serviciilor și a tiparelor clienților (11.12.2026) și cu Brieful strategic (27.11.2026). Validează tonul fiecărei postări a brandului TaxFlow. Pentru vocea fondatorului: `ion-tone-guard.md`.
+> Sursă: Strategie de Marketing & Comunicare TaxFlow, actualizată cu Analiza prezentării serviciilor și a tiparelor clienților (11.12.2026) cu Brieful strategic (27.11.2026) și cu regulile de copywriting validate în KB (14.12.2026). Validează tonul fiecărei postări a brandului TaxFlow. Pentru vocea fondatorului: `ion-tone-guard.md`.
 
 ---
 
@@ -63,6 +63,24 @@ Postările narative (tensiune) și cele structurate (soluție) au tonuri distinc
 
 ### 7. Fără repetiție structurală
 Două postări consecutive nu încep cu același tipar structural. Arhiva se citește înainte de fiecare draft.
+
+### 8. Concret, direct, scurt
+- Cel puțin o imagine concretă din operațiunile antreprenorului: un moment din lună, o sumă, un document, întrebarea pe care și-o pune. Nu descrierea generală a situației.
+- Cititorul e adresat direct („tu”), cu același registru în tot textul. Pe Meta, adresarea directă e regula; pe LinkedIn rămâne, fără imperativ.
+- Propoziții scurte și simple, o idee pe propoziție. Prima propoziție are cea mai mare greutate: se rescrie până oprește lectura în diagonală.
+
+### 9. Sita de curățare
+Se aplică după redactare, înainte de checklist, în ordinea de mai jos.
+
+1. **Verbul, nu substantivul procedurii.** Verbele transformate în substantive revin la verb, cu TaxFlow sau antreprenorul ca subiect. Ținte frecvente: asigurarea, efectuarea, realizarea, gestionarea, optimizarea.
+   - ❌ „Asigurăm efectuarea înregistrării documentelor.”
+   - ✅ „Înregistrăm documentele.”
+2. **Fără modale de ezitare.** Ies „poate”, „ar putea ajuta”, „ar fi bine să”, „încercăm să”. Rămân doar modalele care descriu un risc juridic sau fiscal real („poate fi reîncadrat”): fără ele, afirmația devine falsă.
+3. **Situația, nu eticheta.** Problemă, provocare, dificultate, soluție, haos operațional nu apar în text. „Haos operațional” rămâne vocabular de strategie, nu de copy.
+   - ❌ „Ai probleme de cash flow?”
+   - ✅ „Pe 25 nu știi dacă ai bani de salarii.”
+4. **Adjectivul slab cedează cifrei** (extinderea regulii 1). Important, eficient, complex, optim se înlocuiesc cu o cifră; dacă nu există cifră verificată, cu un adjectiv precis. Niciodată cu un superlativ.
+5. **Testul ștergerii.** Fiecare cuvânt care poate dispărea fără pierdere de sens dispare.
 
 ---
 
@@ -150,6 +168,8 @@ Un post e aliniat cu tone-ul TaxFlow dacă:
 - [ ] Nu folosește jargon contabil fără explicație
 - [ ] Sună calm și structurat, nu entuziast sau alarmist
 - [ ] Afirmația centrală poate fi verificată (cifră, proces, termen, mecanism), nu doar crezută
+- [ ] Conține cel puțin o imagine concretă din operațiunile antreprenorului (regula 8)
+- [ ] A trecut prin sita de curățare (regula 9): fără substantive de procedură, modale de ezitare, etichete, adjective slabe, cuvinte în plus
 - [ ] E în registrul TaxFlow; dacă ia poziție sau critică o practică a pieței, trece la `ion-tone-guard.md`
 - [ ] Nu menționează AccounteX sau asociația
 - [ ] Dovedește o concluzie din analiză — dacă nu dovedește niciuna, nu se publică
