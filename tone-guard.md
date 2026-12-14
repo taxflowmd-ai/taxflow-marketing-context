@@ -1,6 +1,6 @@
 # TaxFlow — Tone Guard
 
-> Sursă: Strategie de Marketing & Comunicare TaxFlow, actualizată cu Analiza prezentării serviciilor și a tiparelor clienților (11.12.2026). Folosit pentru a valida tone-ul fiecărui post înainte de publicare.
+> Sursă: Strategie de Marketing & Comunicare TaxFlow, actualizată cu Analiza prezentării serviciilor și a tiparelor clienților (11.12.2026) și cu Brieful strategic (27.11.2026). Validează tonul fiecărei postări a brandului TaxFlow. Pentru vocea fondatorului: `ion-tone-guard.md`.
 
 ---
 
@@ -66,19 +66,24 @@ Două postări consecutive nu încep cu același tipar structural. Arhiva se cit
 
 ---
 
-## Două registre
+## Registrul TaxFlow
 
-Vocea instituțională și vocea fondatorului nu se amestecă în același text.
+Acest document guvernează doar vocea brandului TaxFlow. Vocea fondatorului are reguli proprii în `ion-tone-guard.md` și `ion-strategic-themes.md`. Cele două voci nu se amestecă în același text: **fondatorul provoacă, brandul demonstrează.**
 
-|  | TaxFlow (Sage) | Ion (fondator) |
-|---|---|---|
-| **Rol** | Descrie tiparul și rezolvă | Ia poziție și creează tensiune |
-| **Persoana** | „Tu” / impersonal, niciodată „eu” | „Eu”, experiență proprie |
-| **Deschidere** | Un contrast calm | O afirmație care contrazice norma industriei |
-| **Închidere** | O întrebare de reflecție sau nimic | O poziție, fără CTA |
-| **Interzis** | Opinie personală, ironie | Ton instituțional, ofertă comercială |
+|  | TaxFlow (Sage) |
+|---|---|
+| **Rol** | Descrie tiparul și rezolvă |
+| **Persoana** | „Tu” / impersonal, niciodată „eu” |
+| **Deschidere** | Un contrast calm |
+| **Închidere** | O întrebare de reflecție sau nimic |
+| **Interzis** | Opinie personală, ironie, critica practicilor pieței (aceasta aparține vocii lui Ion) |
 
-Vocea lui Ion vorbește despre standarde („ce ar trebui să primească orice antreprenor de la contabilul lui”), nu despre povestea TaxFlow. Vizual: fără logo TaxFlow pe postările lui Ion.
+### Ce rămâne în afara brandului
+- Critica practicilor pieței și seria standardului, capitol cu capitol: vocea lui Ion.
+- AccounteX și asociația: nu apar în comunicarea TaxFlow. Asociația nu trebuie să pară un canal de vânzare al TaxFlow.
+
+### Formulări care nu mai diferențiază
+„Contabil vs. CFO”, „partener, nu prestator”, „nu doar conformitate”, AI ca diferențiere: nu se folosesc ca mesaj central nici de brand. Lista completă, cu înlocuirile, se află în `ion-tone-guard.md`.
 
 ---
 
@@ -145,6 +150,7 @@ Un post e aliniat cu tone-ul TaxFlow dacă:
 - [ ] Nu folosește jargon contabil fără explicație
 - [ ] Sună calm și structurat, nu entuziast sau alarmist
 - [ ] Afirmația centrală poate fi verificată (cifră, proces, termen, mecanism), nu doar crezută
-- [ ] Respectă un singur registru (TaxFlow sau Ion), fără amestec
+- [ ] E în registrul TaxFlow; dacă ia poziție sau critică o practică a pieței, trece la `ion-tone-guard.md`
+- [ ] Nu menționează AccounteX sau asociația
 - [ ] Dovedește o concluzie din analiză — dacă nu dovedește niciuna, nu se publică
 - [ ] Ar putea fi citit de Andreea, Eric, Victor sau Alexandru (avatarele) și ei să simtă "exact așa mă simt eu"
