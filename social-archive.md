@@ -896,7 +896,6 @@ Ca director financiar, am ajuns de partea cealaltă a aceluiași mesaj. Din spat
 Nu eram întâi un contabil neglijent, apoi un director nerăbdător. Eram același om, într-un sistem în care întrebarea nu avea termen.
 Susțin că partea de muncă financiară în care cineva întreabă și cineva răspunde merită aceeași disciplină ca declarația: un termen scris, cunoscut de ambele părți dinainte. Nu „cât de repede se poate”, ci „în 24 de ore”.
 Declarația întârziată primește amendă. Decizia luată fără cifră nu primește nimic, și o plătește tot antreprenorul.
-
 Facebook:
 Am stat ani de zile pe scaunul celui care răspunde, apoi pe al celui care decide. De pe al doilea am înțeles ce nu vedeam de pe primul: pentru cine are de luat o decizie, un răspuns fără termen e aproape la fel de scump ca unul greșit.
 Ca contabil-șef, ziua mea o conduceau termenele: declarația, raportul, plata la buget. Mesajul directorului nu avea termen, așa că aștepta.
