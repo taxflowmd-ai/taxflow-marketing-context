@@ -879,6 +879,35 @@ Articolul complet — link în comentariu.
 
 ---
 
+## Post #36
+- **Data:** 15.12.2026
+- **Voce:** Ion — fondator (profil personal)
+- **Canale:** LinkedIn personal + Facebook personal
+- **Tema strategică:** Tema Ion 1 — Practicile pe care standardul le respinge
+- **Capitol standard:** —
+- **Avatar țintă:** Fondator IMM
+- **Mecanism:** Nu un contabil mai rapid, ci o întrebare care are termen, la fel ca o declarație
+- **Framing principal:** Practica „răspunsul când se poate”, văzută de același om de pe două scaune (contabil-șef, apoi director financiar): întrebarea antreprenorului e singura din agendă fără termen, deși în spatele ei stă o decizie care nu așteaptă. Criteriul: un termen scris, cunoscut de ambele părți dinainte (la TaxFlow, 24h în contract), tratat ca o declarație.
+- **Conținut integral:**
+LinkedIn:
+Am stat ani de zile pe scaunul celui care răspunde, apoi pe al celui care decide. De pe al doilea am înțeles ce nu vedeam de pe primul: pentru cine are de luat o decizie, un răspuns fără termen e aproape la fel de scump ca unul greșit.
+Ca contabil-șef, ziua mea o conduceau termenele. Declarația avea dată, raportul avea dată, plata la buget avea dată. Mesajul directorului, „cât avem disponibil până vineri?”, nu avea. Îl rezolvam între două termene, cu bună-credință, și mi se părea firesc: ce are termen legal nu întârzie, restul se face cum se poate.
+Ca director financiar, am ajuns de partea cealaltă a aceluiași mesaj. Din spatele lui nu mai vedeam o întrebare, ci o decizie: plătesc furnizorul, semnez contractul, angajez omul. Decizia nu aștepta răspunsul. Se lua oricum, doar că fără cifră.
+Nu eram întâi un contabil neglijent, apoi un director nerăbdător. Eram același om, într-un sistem în care întrebarea nu avea termen.
+Susțin că partea de muncă financiară în care cineva întreabă și cineva răspunde merită aceeași disciplină ca declarația: un termen scris, cunoscut de ambele părți dinainte. Nu „cât de repede se poate”, ci „în 24 de ore”.
+Declarația întârziată primește amendă. Decizia luată fără cifră nu primește nimic, și o plătește tot antreprenorul.
+
+Facebook:
+Am stat ani de zile pe scaunul celui care răspunde, apoi pe al celui care decide. De pe al doilea am înțeles ce nu vedeam de pe primul: pentru cine are de luat o decizie, un răspuns fără termen e aproape la fel de scump ca unul greșit.
+Ca contabil-șef, ziua mea o conduceau termenele: declarația, raportul, plata la buget. Mesajul directorului nu avea termen, așa că aștepta.
+Ca director financiar, am văzut ce era în spatele lui: o decizie care nu aștepta. Se lua oricum, doar că fără cifră.
+Eram același om, într-un sistem în care întrebarea nu avea termen. Susțin că ea merită același termen scris ca o declarație: cunoscut de ambele părți dinainte, nu „cât de repede se poate”.
+Declarația întârziată primește amendă. Decizia luată fără cifră nu primește nimic, și o plătește tot antreprenorul.
+- **Vizual:** feed 1:1, 1080×1080 (`post36-visual-v5-1080.png`). Intrare de dicționar pentru „termen” (lat. terminus — „limită, hotar”; „Momentul până la care trebuie făcut ceva”), apoi fraza „Un răspuns fără termen e aproape la fel de scump ca unul greșit.” Lora, accent mov-prună (#622454), fără logo TaxFlow, semnătură „Ion Gonța”.
+- **Note pentru evitarea repetiției:** Prima postare Tema Ion 1 și prima cu scenă autobiografică (două scaune: contabil-șef / director financiar). Deschiderea e fraza-nucleu, nu un citat (diferit de #35). Final: contrast „declarație întârziată — amendă / decizie fără cifră — plătită de antreprenor”; nu se reia în 4–6 săptămâni. Imaginea celor două scaune e consumată; nu se reia în următoarele 8 săptămâni. Criteriul „termen scris” e consumat pe Tema Ion 1; măsurarea respectării termenului de 24h rămâne rezervată pentru Tema Ion 5, după ce TaxFlow are date proprii. Cardul-definiție („termen”, cu etimologie) e un format nou: nu se repetă imediat, dar poate deveni serie dacă funcționează. Practici rămase pe Tema 1: prețul netransparent, haosul documentelor, conformitatea; continuitatea se amână din cauza suprapunerii cu brandul (#33). Arhiva are încă #23 dublat.
+
+---
+
 ## Note de utilizare
 - **Tema strategică** = una din cele 6 teme din `strategic-themes.md`. Nu repeta aceeași temă 2 săptămâni la rând decât dacă unghiul e clar diferit.
 - **Avatar țintă** = unul din cele 4 avatare, sau "General" pentru postări de autoritate/brand care nu vizează un avatar specific.
