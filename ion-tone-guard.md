@@ -48,7 +48,7 @@ Ion scrie standardul în public. Nu descrie TaxFlow, ci cum ar trebui să arate 
 ## Reguli de scriere
 
 ### 1. Critică + alternativă, în același text
-Diferența față de regula 6 din `tone-guard.md` e intenționată. La Ion, tensiunea fără alternativă e doar o plângere. Structura minimă are trei pași: practica numită, de ce nu funcționează, apoi criteriul care o înlocuiește.
+Diferența față de regula 6 din `tone-guard.md` e intenționată. La Ion, tensiunea fără alternativă e doar o plângere.
 - ❌ „Majoritatea contabililor nu explică nimic clientului."
 - ✅ „Raportarea obligatorie nu răspunde la întrebarea antreprenorului. Un standard ar cere un raport lunar pe o pagină, cu deciziile care trebuie luate, responsabilul și termenul."
 
@@ -72,19 +72,6 @@ Fără rezumat și fără CTA. Testul: dacă ultima frază poate fi ștearsă f�
 
 ### 8. Niciun caz identificabil
 Cazul este real, datat la nivel de an sau perioadă și anonimizat („unul dintre partenerii noștri"), fără cifre care permit recunoașterea.
-
-### 9. Sita de curățare
-Se aplică după redactare, înainte de checklist, în ordinea de mai jos, pentru postări și pentru articolele RadarXpert.
-
-1. **Practica se numește prin ce face cineva, nu prin substantivul procedurii.** Verbele transformate în substantive revin la verb. Ținte frecvente: asigurarea, efectuarea, realizarea, gestionarea, prestarea.
-   - ❌ „Lipsa efectuării reconcilierii lunare."
-   - ✅ „Nimeni nu reconciliază lunar."
-2. **Fără modale de ezitare.** Ies „poate", „ar fi bine să", „ar trebui, probabil". Calibrarea nu se face prin modale, ci prin regula de calibrare: se neagă varianta exagerată și se susține cea mai mică („Nu susțin că… Susțin altceva…"). Rămân doar modalele care descriu un risc juridic sau fiscal real.
-3. **Practica, nu eticheta.** Problemă, provocare, dificultate, soluție, haos operațional nu apar în text. Regula se aplică și mecanismului: X și Y din „Nu X, ci Y" sunt acțiuni sau întrebări verificabile, nu concepte.
-   - ❌ „Nu lipsa de transparență, ci…"
-   - ✅ „Nu «cât costă», ci «ce intră în preț și cine răspunde de fiecare parte»."
-4. **Adjectivul slab cedează criteriului.** Important, eficient, complex, corect se înlocuiesc cu criteriul sau cifra care le dovedește (regula 3). Niciodată cu un superlativ.
-5. **Testul ștergerii.** Fiecare cuvânt care poate dispărea fără pierdere de sens dispare.
 
 Ce NU se preia din regulile generale de copywriting, intenționat:
 - Adresarea directă: rămâne regula 6, fără „tu" către cititor.
@@ -114,7 +101,7 @@ Au devenit narativ comun după Forumul FCAC (18–19.11.2026). Nu se folosesc ca
 | | Postare (LinkedIn / Facebook personal) | Articol RadarXpert |
 |---|---|---|
 | Lungime | 120–250 de cuvinte | 1.200–1.500 de cuvinte |
-| Structură | Practica → de ce nu funcționează → criteriul | Arhitectura din skill-ul RadarXpert |
+| Structură | Liberă | Arhitectura din skill-ul RadarXpert |
 | Formatare | Paragrafe scurte, fără liste lungi | H2, fără bold sau liste în corp |
 | Caz | Opțional, un singur detaliu concret | Obligatoriu, real și datat |
 
@@ -130,6 +117,5 @@ Au devenit narativ comun după Forumul FCAC (18–19.11.2026). Nu se folosesc ca
 - [ ] Zero CTA, zero logo TaxFlow, zero mențiune a AccounteX sau a asociației?
 - [ ] Persoana: „eu" pentru poziție, „noi" pentru muncă, fără „tu" imperativ?
 - [ ] Finalul e o poziție sau o inversare, nu un rezumat?
-- [ ] A trecut prin sita de curățare (regula 9), inclusiv X și Y din mecanism formulate ca acțiuni, nu ca etichete?
 - [ ] Cazul e anonimizat și nerecunoscut?
 - [ ] Postarea nu repetă structura ultimei postări a lui Ion (`social-archive.md`)?
