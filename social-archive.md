@@ -907,6 +907,29 @@ Declarația întârziată primește amendă. Decizia luată fără cifră nu pri
 
 ---
 
+## Post #37
+- **Data:** de stabilit (după 18.12.2026; recomandat a doua jumătate a lui ianuarie 2027)
+- **Voce:** Ion — fondator (profil personal)
+- **Canale:** LinkedIn personal + Facebook personal
+- **Tema strategică:** Tema Ion 4 — Profesia: lecția incomodă
+- **Capitol standard:** —
+- **Avatar țintă:** Fondator IMM
+- **Mecanism:** Nu contractul de împrumut, ci sursa banilor din spatele lui
+- **Framing principal:** Finanțarea afacerilor noi prin împrumuturi de la fondator sau apropiați, înregistrată corect contabil, dar fără sursa documentată. Criteriul: documentul sursei la dosar de la prima intrare. Lecția: contabilul care întreabă e primul filtru, nu o frână.
+- **Conținut integral:**
+Cele mai multe probleme cu proveniența banilor nu încep cu bani murdari. Încep cu bani curați, documentați prost.
+Știrile din ultimele săptămâni au readus subiectul în discuție. Tiparul îl recunoaște orice contabil, și el apare des în afaceri perfect legale. Iată șase greșeli pe care le-aș evita din prima zi.
+ - Contractul de împrumut ținut drept dovadă. Contractul arată pe ce cale au intrat banii în firmă, nu de unde provin. Dovada e extrasul, actul de vânzare sau declarația de venit, puse la dosar odată cu banii.
+ - Banii mutați între persoane și firme apropiate. Fiecare transfer are o explicație, dar întreg circuitul nu are. O singură cale de finanțare documentată, e mai sigură decât cinci.
+ - Proiectul pornit fără capital. O firmă cu capital zero și cu investiția integral pe datorii are capital propriu negativ din primul an. Pentru bancă și pentru fisc, acesta e primul semn de întrebare.
+ - Afacerea funcționează, dar raportul arată zero. Diferența dintre ce se vede public și ce se raportează e primul lucru pe care îl observă un inspector.
+ - Stilul de viață afișat peste venitul declarat. Ce se postează online a devenit sursă de verificare pentru fisc. Cine își arată cheltuielile trebuie să poată arăta și veniturile din spatele lor.
+ - Contabilul ales pentru că nu pune întrebări. În sensul legii privind prevenirea spălării banilor, obligația profesiei e să își cunoască clientul și proveniența banilor, iar operațiunile suspecte să le raporteze. Întrebarea „de unde banii?” vine oricum, diferența o face cine o pune și când.
+Un standard ar cere un singur lucru: orice mijloace intrate în firmă din altă sursă decât vânzările, are la dosar documentul sursei din ziua în care a intrat. Cine respectă regula nu are nimic de reconstituit din memorie atunci când întrebarea o pune altcineva.
+- **Note pentru evitarea repetiției:** Deschidere-teză (diferită de scena autobiografică din #36 și de citatul din #35). Calibrare „Nu spun... Spun...” (în #36 a fost „Susțin că”). Final prin inversare („amână întrebarea”) — nu se reia în 4–6 săptămâni. Direcția banilor: în firmă (sursa), distinctă de #23 (bani scoși din firmă) și #31 (împrumut asociat pentru timing dividende); mecanismul împrumut-asociat nu se mai folosește pe nicio voce 6–8 săptămâni. Fără caz de client; inspirat dintr-un tipar public, deliberat neidentificabil — nu se adaugă detalii de structură (două firme, HoReCa, lux) în comentarii. Arhiva are încă #23 dublat.
+
+---
+
 ## Note de utilizare
 - **Tema strategică** = una din cele 6 teme din `strategic-themes.md`. Nu repeta aceeași temă 2 săptămâni la rând decât dacă unghiul e clar diferit.
 - **Avatar țintă** = unul din cele 4 avatare, sau "General" pentru postări de autoritate/brand care nu vizează un avatar specific.
@@ -918,8 +941,4 @@ Postările alternează între: (a) educație/proces explicat în pași, (b) pozi
 **Schimbare de ton observată din aprilie-iunie 2026:** 
 postările au evoluat spre conținut mai tehnic și mai personal — eseuri de leadership (Post #17), advisory fiscal cu calcule exacte (Post #21), studii de caz de structurare cu sume reale (Post #22). Vocea pare să se îndrepte spre poziționarea fondatorului ca expert individual (founder-voice), nu doar brand TaxFlow — consistent cu direcția discutată separat de disociere/transfer de autoritate. Dacă acest unghi continuă, e important să rămână ancorat în `tone-guard.md` (fără jargon excesiv, claritate peste tehnicitate) chiar și atunci când subiectul e complex.
 
-**Atenție la repetiție de nișă:** 
-Post #4 (stomatolog — deschidere SRL) și Post #22 (clinică stomatologică — structurare investiție) folosesc aceeași nișă profesională. E ok ca progresie (de la "cum deschizi" la "cum optimizezi"), dar nu mai relua nișa stomatologică curând fără un unghi nou.
-**Atenție la unghi (din Post #23):** 
-primul post din arhivă în format mit-busting/comparativ (3 variante greșite, fără client concret). Nu relua acest format următoarele 2-3 postări — variază înapoi spre studiu de caz sau autoritate personală.
 ---
