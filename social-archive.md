@@ -930,6 +930,37 @@ Un standard ar cere un singur lucru: orice mijloace intrate în firmă din altă
 
 ---
 
+## Post #38
+- **Data:** de stabilit (recomandat în săptămâna 21–25.12.2026)
+- **Voce:** Ion — fondator (profil personal)
+- **Canale:** LinkedIn personal + Facebook personal
+- **Tema strategică:** Tema Ion 1 — Practicile pe care standardul le respinge
+- **Capitol standard:** —
+- **Avatar țintă:** Fondator IMM
+- **Mecanism:** Nu cine folosește AI, ci unde au ajuns orele eliberate
+- **Framing principal:** Practica anunțării AI ca motiv de alegere, fără rezultat pentru client. Criteriul: un rezultat măsurat înainte și după (termen de răspuns, termen de livrare, erori sau preț), cel puțin unul îmbunătățit.
+- **Conținut integral:**
+LinkedIn:
+Anunțul că o firmă folosește inteligența artificială nu îi spune clientului nimic despre ce va primi. Spune doar că furnizorul și-a schimbat instrumentele.
+
+Tot mai des aud folosirea AI prezentată ca motiv de alegere. Procesele automatizate, costurile mai mici și marja mai bună sunt vești bune pentru cel care vinde. Clientul poate plăti același preț, primi același produs în același termen și aștepta la fel de mult un răspuns.
+
+Nu contest utilitatea AI. O firmă care poate automatiza și nu o face irosește orele oamenilor ei. Contest ideea că eficiența internă e un merit pe care clientul ar trebui să-l aplaude.
+
+Întrebarea nu este cine folosește AI, ci unde au ajuns orele eliberate.
+
+Un standard ar cere ca orice asemenea anunț să vină cu un rezultat măsurat: termenul de răspuns, termenul de livrare, numărul erorilor sau prețul, înainte și după. Cel puțin unul trebuie să se fi schimbat în favoarea clientului.
+
+Dacă nu s-a schimbat niciunul, anunțul e despre marja furnizorului. Iar marja lui nu e un argument de cumpărare.
+
+Facebook:
+Același text, cu prima frază: „«Folosim AI» nu îi spune clientului nimic despre ce va primi.”
+
+- **Vizual:** feed 1:1, 1080×1080 („Orele eliberate 1080.png”). Tipografic, Lora, accent mov-prună (#622454), fără logo. „Folosim AI.” / „Unde au ajuns orele eliberate?” / „termen · erori · preț. Ce s-a schimbat pentru client?”, semnătură „Ion Gonța”.
+- **Note pentru evitarea repetiției:** Prima postare pe tema AI în vocea fondatorului; practică nouă pe Tema Ion 1, în afara celor cinci listate. Deschidere: anunț-clișeu contrazis. Calibrare „Nu contest... Contest...”, care nu se reia în 4–6 săptămâni. Final prin poziție despre marjă. Unghiul „AI și orele eliberate” nu se reia în 8 săptămâni, nici pe brand. Rămân pe Tema 1: prețul netransparent, haosul documentelor, conformitatea. #23 apare în continuare dublat.
+
+---
+  
 ## Note de utilizare
 - **Tema strategică** = una din cele 6 teme din `strategic-themes.md`. Nu repeta aceeași temă 2 săptămâni la rând decât dacă unghiul e clar diferit.
 - **Avatar țintă** = unul din cele 4 avatare, sau "General" pentru postări de autoritate/brand care nu vizează un avatar specific.
