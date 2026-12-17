@@ -960,6 +960,38 @@ Același text, cu prima frază: „«Folosim AI» nu îi spune clientului nimic 
 - **Note pentru evitarea repetiției:** Prima postare pe tema AI în vocea fondatorului; practică nouă pe Tema Ion 1, în afara celor cinci listate. Deschidere: anunț-clișeu contrazis. Calibrare „Nu contest... Contest...”, care nu se reia în 4–6 săptămâni. Final prin poziție despre marjă. Unghiul „AI și orele eliberate” nu se reia în 8 săptămâni, nici pe brand. Rămân pe Tema 1: prețul netransparent, haosul documentelor, conformitatea. #23 apare în continuare dublat.
 
 ---
+
+## Post #39
+- **Data:** 21.12.2026
+- **Canale:** LinkedIn + Meta
+- **Tema strategică:** Tema 6 — Parteneriat real, nu tranzacție (+ Tema 1 — Operator financiar extern)
+- **Avatar țintă:** Fondator IMM (HoReCa, locație nouă)
+- **Framing principal:** Ce primește concret antreprenorul care deschide o locație HoReCa cu TaxFlow, pe patru etape aliniate cu vizualul (Intenție / Pregătire / Realizare / Creștere). Livrabile formulate ca rezultat, nu ca metodă — fără criterii, praguri sau softuri numite, ca să nu devină rețetă pentru concurență.
+- **Vizual:** 1080×1080, fraza de deschidere pe TaxFlow Green, axă cu 4 puncte (Intenție–Pregătire–Realizare–Creștere), logo clasic alb. Font SamsungSharpSans-Bold („ț” compus — fontul nu are glifa cu virgulă).
+- **Conținut integral:**
+O locație HoReCa nouă plătește chirie și salarii înainte să încaseze primul leu. Fiecare decizie luată până atunci se vede abia după deschidere.
+Ce primește un antreprenor care deschide o locație împreună cu TaxFlow:
+Intenție — înainte de semnătură
+— Planul financiar primit, verificat: ce lipsește din el și cât cântărește.
+— Scenarii pe condițiile negociabile, cu efectul fiecăreia în lei.
+— Poziția de negociere, scrisă, și un om de partea ta la masă.
+— Riscurile din contract, numite înainte să semnezi.
+Pregătire — până la deschidere
+— Planul de lansare în ordine cronologică, cu priorități și lipsurile marcate.
+— Softul, serverul și furnizorii, aleși după ce trebuie să arate evidența.
+— Sistemul de salarizare, legat de ce vrei să obții de la echipă.
+Realizare — deschiderea
+— Softul adaptat la cum lucrează locația. Discuțiile cu dezvoltatorii și furnizorii le purtăm cu tine sau în locul tău.
+— Autorizațiile și notificările, urmărite până la obținere.
+Creștere — după deschidere
+— Încasările din casa de marcat, comparate cu evidența.
+— Angajările și eliberările, înregistrate la zi.
+— Ce nu se leagă între stoc, încasări și salarii, semnalat în aceeași lună.
+Câte dintre deciziile deschiderii tale au avut o cifră în spate?
+
+- **Note pentru evitarea repetiției:** Prima postare de brand tip „ce primești” pe o nișă, cu axa în 4 cuvinte ca semnătură vizuală — poate deveni format de serie pe alte nișe (stomatologie, comerț), dar nu în următoarele 4 săptămâni. Deschidere cu imagine operațională (chirie și salarii înainte de încasări) — nu se reia 6–8 săptămâni. Motivul „înainte de semnătură” apare ca etapă, după #35 unde era teză — nu se mai folosește 6 săptămâni. Final „câte decizii au avut o cifră în spate” — nu se reia 4–6 săptămâni. Fără cazuri identificabile; detaliile din fișe nu se adaugă în comentarii. Arhiva are încă #23 dublat.
+
+---
   
 ## Note de utilizare
 - **Tema strategică** = una din cele 6 teme din `strategic-themes.md`. Nu repeta aceeași temă 2 săptămâni la rând decât dacă unghiul e clar diferit.
